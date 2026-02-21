@@ -1,0 +1,25 @@
+﻿NBA 2K26 Build Name System - Complete Reverse Engineering
+
+HOW BUILD NAMES WORK:
+"1. Each position has 20 threshold values (one per attribute, excluding Free Throw)"
+"2. When your attribute meets/exceeds its position threshold, it 'qualifies'"
+3. The combination of 3-7 qualifying attributes determines your build name
+4. The same qualifying pattern gives different names per position
+
+HOW CAPS WORK:
+1. Caps are determined by Height (inches) + Weight (lbs) + Wingspan (inches)
+2. Taller/heavier builds get higher interior caps but lower perimeter caps
+3. Position does NOT affect caps - only physical dimensions matter
+"4. Valid heights: 5'9"" (69"") to 7'4"" (88"")"
+
+HOW TO USE THIS GUIDE:
+1. Go to 'Build Names Guide' tab to find your desired build name
+2. Check which attributes must meet their threshold
+3. Go to 'Cap Calculator' tab to verify your physical build can reach those thresholds
+4. Check 'Thresholds' tab for the exact values per position
+
+DATA SOURCE:
+"Extracted from build-engine.wasm, build-data.bin, build-names.bin"
+"Total entries: 137,958"
+"Unique build names: 4,131"
+"Unique (name, position) combinations: 14,085"
